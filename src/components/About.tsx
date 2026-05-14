@@ -2,10 +2,10 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Code2, Smartphone,  Users,  Award, Star, 
-  Atom, Type, Triangle, Lightbulb, Target, 
-  Rocket, Brain, Heart, Sparkles, CheckCircle,  Flame, Github
+  Atom, Type, Lightbulb, Target, 
+  Rocket, CheckCircle, Github
 } from 'lucide-react';
-import { SiNodedotjs, SiMongodb, SiFirebase, SiRedux, SiTailwindcss, SiNextdotjs, SiJavascript } from 'react-icons/si';
+import { SiNodedotjs, SiFirebase, SiTailwindcss } from 'react-icons/si';
 
 const About = () => {
   const [activeTab, setActiveTab] = useState('story');
@@ -36,12 +36,12 @@ const About = () => {
   // ];
 
   const achievements = [
-    'Built production-ready mobile apps with in-app purchases',
-    'Developed responsive dashboards, blogs, and AI-powered tools',
-    'Integrated Firebase Auth, Firestore, and Cloud Functions',
-    'Implemented RevenueCat for subscription management',
-    'Integrated AI APIs including OpenAI, Gemini, and Replicate',
-    'Designed seamless UIs and payment systems'
+    'Built responsive web interfaces with React and TypeScript',
+    'Styled layouts with Tailwind CSS and component-driven patterns',
+    'Shipped a personal portfolio with animations and project showcases',
+    'Comfortable with Git, GitHub, and collaborative workflows',
+    'Focused on accessibility, readability, and maintainable structure',
+    'Open to freelance work, internships, and full-time roles'
   ];
 
   const technologies = [
@@ -170,16 +170,16 @@ const About = () => {
                       
                       <div className="space-y-6 text-gray-600 leading-relaxed">
                         <p className="text-lg">
-                          I'm Nouman Khan — a developer passionate about building clean, scalable, and user-focused applications.
+                          I'm Ihtisham ul Hadi — a developer focused on building clean, responsive, and user-friendly web experiences.
                         </p>
                         <p>
-                          I specialize in both web and mobile development using React, React Native, TypeScript, Firebase, and modern tools like CLI, Tailwind, GitHub, and Node.js.
+                          I work with React, TypeScript, Tailwind CSS, and modern tooling to turn ideas into interfaces that are easy to use and maintain.
                         </p>
                         <p>
-                          From production-ready mobile apps with in-app purchases to responsive dashboards, blogs, and AI-powered tools — I've built real-world solutions that drive impact.
+                          From polished marketing sites to interactive dashboards, I enjoy solving UI problems, improving performance, and writing code that teammates can build on.
                         </p>
                         <p>
-                          Whether it's building smart features, integrating payment systems, or designing seamless UIs, I focus on shipping products that solve real problems and deliver value.
+                          If you are hiring, need a landing page, or want to collaborate on a product, I would love to hear from you—reach out by email or WhatsApp.
                         </p>
                       </div>
                     </motion.div>

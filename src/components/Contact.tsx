@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import cvFile from '../assets/Pi7_Tool_Omar Zahid CV.pdf';
-import { Mail, Phone,  Send, Check, Github, Linkedin, Twitter, MessageCircle, Calendar, Coffee, Download } from 'lucide-react';
+import { motion } from 'framer-motion';
+import cvFile from '../assets/Ihtisham-Ul-Hadi-CV.pdf';
+import { Mail, Phone,  Send, Check, Github, MessageCircle, Coffee } from 'lucide-react';
 import { SiWhatsapp, SiCalendly } from 'react-icons/si';
 
 const Contact = () => {
@@ -18,8 +18,8 @@ const Contact = () => {
       icon: Mail,
       title: 'Email Me',
       subtitle: 'Drop me a line',
-      content: 'Nouman.khan9589282@gmail.com',
-      href: 'mailto:Nouman.khan9589282@gmail.com',
+      content: 'ihtishamhadi868@gmail.com',
+      href: 'mailto:ihtishamhadi868@gmail.com',
       color: '#667eea',
       description: 'Best for detailed discussions'
     },
@@ -27,17 +27,17 @@ const Contact = () => {
       icon: Phone,
       title: 'Call Me',
       subtitle: 'Let\'s talk directly',
-      content: '+92 313 094271',
-      href: 'tel:+92313094271',
+      content: '+92 340 9513307',
+      href: 'tel:+923409513307',
       color: '#f093fb',
-      description: 'Available Mon-Fri, 9AM-6PM PKT'
+      description: 'Available Mon–Sat, 9AM–6PM PKT'
     },
     {
       icon: SiWhatsapp,
       title: 'WhatsApp',
       subtitle: 'Quick chat',
-      content: '+92 349 9589282',
-      href: 'https://wa.me/923499589282',
+      content: '+92 340 9513307',
+      href: 'https://wa.me/923409513307',
       color: '#25d366',
       description: 'Fast response guaranteed'
     },
@@ -53,9 +53,9 @@ const Contact = () => {
   ];
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/nouman9589', label: 'GitHub', color: '#333', username: '@nouman9589' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/omar-khan-0b45b52a1/', label: 'LinkedIn', color: '#0077b5', username: 'Omar Khan' },
-    { icon: Twitter, href: '#', label: 'Twitter', color: '#1da1f2', username: '@nouman9589' },
+    { icon: Github, href: 'https://github.com/ihtishamhadi868-png', label: 'GitHub', color: '#333', username: '@ihtishamhadi868-png' },
+    { icon: SiWhatsapp, href: 'https://wa.me/923409513307', label: 'WhatsApp', color: '#25d366', username: '+92 340 9513307' },
+    { icon: Mail, href: 'mailto:ihtishamhadi868@gmail.com', label: 'Email', color: '#667eea', username: 'ihtishamhadi868@gmail.com' },
   ];
 
   const quickMessages = [
@@ -170,7 +170,7 @@ const Contact = () => {
             onClick={() => {
               const link = document.createElement('a');
               link.href = cvFile;
-              link.download = 'Omar_Khan_CV.pdf';
+              link.download = 'Ihtisham-Ul-Hadi-CV.pdf';
               document.body.appendChild(link);
               link.click();
               document.body.removeChild(link);
@@ -414,7 +414,7 @@ const Contact = () => {
             >
               <h3 className="text-xl font-bold text-gray-700 mb-6">Connect With Me</h3>
               <div className="space-y-4">
-                {socialLinks.map((social, index) => (
+                {socialLinks.map((social) => (
                   <motion.a
                     key={social.label}
                     href={social.href}

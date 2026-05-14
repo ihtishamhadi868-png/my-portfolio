@@ -1,4 +1,3 @@
-
 import { motion } from 'framer-motion';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
@@ -11,9 +10,15 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import NotFound from './components/NotFound';
 
+/** Subpath deploys (e.g. GitHub Pages): Vite sets `import.meta.env.BASE_URL` like `/my-portfolio/`. */
+const routerBasename =
+  import.meta.env.BASE_URL.length > 1
+    ? import.meta.env.BASE_URL.replace(/\/$/, '')
+    : undefined;
+
 function App() {
   return (
-    <Router>
+    <Router basename={routerBasename}>
       <div className="min-h-screen transition-colors duration-500" style={{ backgroundColor: 'var(--neu-bg)' }}>
         <Navbar />
         <motion.main

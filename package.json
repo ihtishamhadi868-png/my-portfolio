@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:gh-pages": "vite build --base=/my-portfolio/",
+    "preview:gh-pages": "vite preview --base=/my-portfolio/",
     "lint": "eslint .",
     "preview": "vite preview"
   },

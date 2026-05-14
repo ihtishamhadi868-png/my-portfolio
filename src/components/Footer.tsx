@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Heart, ArrowUp, Github, Mail, Linkedin } from 'lucide-react';
+import { Heart, ArrowUp, Github, Mail } from 'lucide-react';
+import { SiWhatsapp } from 'react-icons/si';
 
 const Footer = () => {
   const scrollToTop = () => {
@@ -8,9 +9,9 @@ const Footer = () => {
   };
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/nouman9589', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/omar-khan-0b45b52a1/', label: 'LinkedIn' },
-    { icon: Mail, href: 'mailto:Nouman.khan9589282@gmail.com', label: 'Email' },
+    { icon: Github, href: 'https://github.com/ihtishamhadi868-png', label: 'GitHub' },
+    { icon: Mail, href: 'mailto:ihtishamhadi868@gmail.com', label: 'Email' },
+    { icon: SiWhatsapp, href: 'https://wa.me/923409513307', label: 'WhatsApp' },
   ];
 
   return (
@@ -73,7 +74,7 @@ const Footer = () => {
               >
                 <Heart size={18} className="text-red-400 fill-current" />
               </motion.span>
-              <span>by Nouman Khan</span>
+              <span>by Ihtisham ul Hadi</span>
             </p>
             <p className="text-gray-500">
               © {new Date().getFullYear()} All rights reserved.

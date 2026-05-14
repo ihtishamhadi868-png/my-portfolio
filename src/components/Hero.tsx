@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Github, Linkedin, Copy, Download } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { Github, Download } from 'lucide-react';
+import { SiWhatsapp } from 'react-icons/si';
 import profileImg from '../assets/images/profile.png';
-import cvFile from '../assets/Pi7_Tool_Omar Zahid CV.pdf';
+import cvFile from '../assets/Ihtisham-Ul-Hadi-CV.pdf';
 
 const Hero = () => {
   const containerVariants = {
@@ -76,57 +76,8 @@ const Hero = () => {
   };
 
   const socialLinks = [
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/omar-khan-0b45b52a1/', label: 'LinkedIn' },
-    { icon: Github, href: 'https://github.com/OmarKhan2002', label: 'GitHub' },
-  ];
-
-  // Auto-changing inner text for code snippet
-  const texts = ['Hello Web', 'Hello App'];
-  const [textIndex, setTextIndex] = useState(0);
-  const currentText = texts[textIndex];
-  const [copied, setCopied] = useState(false);
-
-  useEffect(() => {
-    const id = setInterval(() => {
-      setTextIndex((prev) => (prev + 1) % texts.length);
-      setCopied(false);
-    }, 6000);
-    return () => clearInterval(id);
-  }, []);
-
-  const buildSnippetString = (label: string) => `import React from 'react';\n\nexport function Card() {\n  return (\n    <button className=\"px-4 py-2 rounded-xl text-white\">\n      ${label}\n    </button>\n  );\n}`;
-
-  const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(buildSnippetString(currentText));
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1200);
-    } catch { }
-  };
-
-  const codeLines = [
-    <div key="l1"><span className="text-purple-600">import</span> <span className="text-gray-700">React</span> <span className="text-purple-600">from</span> <span className="text-emerald-600">'react'</span>;</div>,
-    <div key="l2"> </div>,
-    <div key="l3"><span className="text-purple-600">export</span> <span className="text-purple-600">function</span> <span className="text-blue-600">Card</span>() {'{'}</div>,
-    <div key="l4" className="pl-4"><span className="text-purple-600">return</span> (</div>,
-    <div key="l5" className="pl-8">&lt;<span className="text-blue-600">button</span> <span className="text-pink-600">className</span>=<span className="text-emerald-600">"px-4 py-2 rounded-xl text-white"</span>&gt;</div>,
-    <div key="l6" className="pl-12">
-      <AnimatePresence mode="wait">
-        <motion.span
-          key={currentText}
-          initial={{ opacity: 0, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -6 }}
-          transition={{ duration: 0.25 }}
-          className="inline-block"
-        >
-          <span className="text-gray-700">{currentText}</span>
-        </motion.span>
-      </AnimatePresence>
-    </div>,
-    <div key="l7" className="pl-8">&lt;/<span className="text-blue-600">button</span>&gt;</div>,
-    <div key="l8" className="pl-4">)</div>,
-    <div key="l9">{'}'}</div>,
+    { icon: Github, href: 'https://github.com/ihtishamhadi868-png', label: 'GitHub' },
+    { icon: SiWhatsapp, href: 'https://wa.me/923409513307', label: 'WhatsApp' },
   ];
 
   return (
@@ -151,28 +102,28 @@ const Hero = () => {
               variants={nameVariants}
               className="text-5xl md:text-7xl font-bold text-gray-700 mb-6 leading-tight"
             >
-              Omar Khan
+              Ihtisham ul Hadi
             </motion.h1>
 
             <motion.h2
               variants={itemVariants}
               className="text-2xl md:text-3xl text-gray-600 mb-6 font-medium"
             >
-              Web & Mobile App Developer
+              Web Developer
             </motion.h2>
 
             <motion.p
               variants={itemVariants}
               className="text-lg text-gray-600 mb-8 leading-relaxed max-w-2xl"
             >
-              React, React Native, TypeScript & Firebase Professional
+              React, TypeScript & modern front-end tooling
             </motion.p>
 
             <motion.p
               variants={itemVariants}
               className="text-base text-gray-600 mb-12 leading-relaxed max-w-2xl"
             >
-              I build intelligent, user-centric digital experiences with React, React Native, TypeScript, and Firebase. Specializing in modern web and mobile apps that prioritize performance and scalability. From seamless UI design to AI integration, I transform ideas into reality through clean code and innovative solutions.
+              I design and build clear, responsive web experiences with React and TypeScript. I care about solid UI, maintainable code, and shipping features that work well for real users—whether that is a portfolio, a dashboard, or a product landing page.
             </motion.p>
 
             <motion.div
@@ -189,7 +140,7 @@ const Hero = () => {
                 onClick={() => {
                   const link = document.createElement('a');
                   link.href = cvFile;
-                  link.download = 'Omar_Khan_CV.pdf';
+                  link.download = 'Ihtisham-Ul-Hadi-CV.pdf';
                   document.body.appendChild(link);
                   link.click();
                   document.body.removeChild(link);
@@ -312,7 +263,7 @@ const Hero = () => {
             >
               <img
                 src={profileImg}
-                alt="Omar Khan"
+                alt="Ihtisham ul Hadi"
                 className="w-full h-full rounded-full object-cover object-[center_30%]"
                 style={{ boxShadow: 'inset 6px 6px 12px var(--neu-shadow-dark), inset -6px -6px 12px var(--neu-shadow-light)' }}
               />

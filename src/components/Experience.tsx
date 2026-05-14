@@ -1,95 +1,70 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  Briefcase, Calendar, MapPin, TrendingUp, Users, Code, Award, 
-  Rocket, Monitor, Palette, Sprout, ChevronDown, ChevronUp,
-  ExternalLink, Star, Zap, Target, CheckCircle
+  Calendar, MapPin, TrendingUp, Users, Code, Award, 
+  Rocket, Monitor, Sprout, ChevronDown, ChevronUp,
+  ExternalLink, Star, Target, CheckCircle
 } from 'lucide-react';
-import { SiReact, SiNodedotjs, SiMongodb, SiAmazon, SiSass, SiFigma, SiGit } from 'react-icons/si';
 
 const Experience = () => {
   const [selectedExperience, setSelectedExperience] = useState<number | null>(null);
 
   const experiences = [
     {
-      title: 'React Native Developer Intern',
-      company: 'Ford 9 Solution',
-      location: 'Swat, Pakistan',
-      period: 'Dec 2024 – Aug 2025',
-      type: 'Internship',
-      description: 'Developed cross-platform mobile apps using React Native CLI with focus on modern mobile development practices and monetization.',
+      title: 'Web Developer (Projects)',
+      company: 'Independent',
+      location: 'Pakistan',
+      period: '2024 – Present',
+      type: 'Projects',
+      description: 'Designing and building web experiences with React, TypeScript, and Tailwind—focused on clear UI and solid fundamentals.',
       achievements: [
-        'Developed cross-platform mobile apps using React Native CLI',
-        'Integrated Firebase Authentication, Firestore, and Cloud Functions',
-        'Implemented AdMob ads (Banner, Interstitial, Rewarded) for monetization',
-        'Built custom Cloud Functions for backend logic and API integrations',
-        'Implemented smooth animations and transitions using Reanimated 3',
-        'Handled subscriptions and payments with RevenueCat integration',
-        'Optimized app performance with lazy loading and image caching',
-        'Implemented push notifications using Firebase Cloud Messaging'
+        'Developed this portfolio with Vite, React Router, and Framer Motion',
+        'Implemented responsive layouts and reusable component patterns',
+        'Used version control (Git/GitHub) for clean history and collaboration',
+        'Practiced performance-minded structure and readable project organization'
       ],
-      skills: ['React Native', 'Firebase', 'Cloud Functions', 'AdMob', 'Reanimated', 'RevenueCat', 'Push Notifications', 'Performance Optimization'],
+      skills: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Git', 'Framer Motion'],
       color: '#667eea',
       icon: Rocket
     },
     {
-      title: 'React Developer Intern',
-      company: 'Ford 9 Solution',
-      location: 'Swat, Pakistan',
-      period: 'Sep – Nov 2024',
-      type: 'Internship',
-      description: 'Built interactive UIs using React.js, Tailwind CSS, and TypeScript with modern development practices.',
+      title: 'Continuous learning',
+      company: 'Self-directed',
+      location: 'Remote',
+      period: 'Ongoing',
+      type: 'Learning',
+      description: 'Expanding skills across the modern front-end stack and real-world project patterns.',
       achievements: [
-        'Built interactive UIs using React.js, Tailwind CSS, and TypeScript',
-        'Used Context API for global state management',
-        'Deployed applications on Firebase Hosting',
-        'Collaborated with development team on various projects'
+        'Deepening TypeScript usage and component architecture',
+        'Exploring API integration, forms, and interactive UI states',
+        'Studying best practices for deployment and hosting'
       ],
-      skills: ['React', 'TypeScript', 'Tailwind CSS', 'Context API', 'Firebase Hosting'],
+      skills: ['JavaScript', 'TypeScript', 'React', 'CSS', 'REST APIs'],
       color: '#f093fb',
       icon: Monitor
     },
     {
-      title: 'Junior Developer (Projects & Freelance)',
-      company: 'Self-Driven',
-      location: 'Remote',
-      period: '2023 – 2024',
-      type: 'Freelance / Projects',
-      description: 'Built and deployed multiple real-world web applications and e-commerce solutions, gaining strong expertise in React ecosystem, Firebase backend, and Node.js.',
+      title: 'Open to opportunities',
+      company: 'Teams & clients',
+      location: 'Remote / Hybrid',
+      period: '—',
+      type: 'Availability',
+      description: 'Available for internships, junior roles, and freelance web work that matches my stack.',
       achievements: [
-        'Portfolio Website (React + Admin Dashboard + Contact Form with SMTP/NodeMailer backend)',
-        'AI Poem Generator (Gemini API, multi-language poems + images, PDF download)',
-        'Mendezz E-Commerce (Firebase store with PayPal integration)',
-        'Weather App (React + OpenWeather API)',
-        'Task Management App (React + Local Storage + CRUD operations)'
+        'Quick to communicate (email & WhatsApp)',
+        'Motivated to contribute to real products and learn from experienced developers',
+        'Happy to pair on UI polish, bug fixes, and documentation'
       ],
-      skills: ['React', 'Node.js', 'Firebase', 'Tailwind', 'Framer Motion', 'GitHub', 'SMTP'],
+      skills: ['Communication', 'Collaboration', 'Problem solving'],
       color: '#43e97b',
       icon: Sprout
-    },
-    {
-      title: 'Frontend Developer Intern',
-      company: 'Ford 9 Solution',
-      location: 'Swat, Pakistan',
-      period: 'Jun – Aug 2024',
-      type: 'Internship',
-      description: 'Started with basic web development, building responsive static websites to learn fundamentals.',
-      achievements: [
-        'Built responsive static websites with HTML5, CSS3, and JavaScript',
-        'Practiced mobile-first design with semantic HTML and accessibility',
-        'Learned modern CSS techniques and responsive design principles',
-        'Collaborated with design team to implement UI/UX requirements'
-      ],
-      skills: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
-      color: '#4facfe',
-      icon: Palette
     }
   ];
 
   const stats = [
     { label: 'Years Experience', value: '1+', icon: Calendar, color: '#667eea' },
-    { label: 'Projects Completed', value: '20+', icon: Code, color: '#f093fb' },
-    { label: 'Internships', value: '3+', icon: Users, color: '#4facfe' },
+    { label: 'Projects & builds', value: '10+', icon: Code, color: '#f093fb' },
+    { label: 'Open to roles', value: 'Yes', icon: Users, color: '#4facfe' },
     { label: 'Technologies', value: '15+', icon: TrendingUp, color: '#43e97b' },
   ];
 

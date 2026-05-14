@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { 
-  Atom, Smartphone, Type, Triangle, Link, 
-  Database, Zap, GitBranch, Layers, Monitor, Smartphone as Mobile
+  Atom, Smartphone, Type, Link, 
+  Zap, GitBranch, Layers, Monitor, Smartphone as Mobile
 } from 'lucide-react';
 import { SiNodedotjs, SiMongodb, SiFirebase, SiRedux, SiTailwindcss, SiNextdotjs } from 'react-icons/si';
 

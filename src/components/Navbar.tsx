@@ -64,11 +64,7 @@ const Navbar = () => {
         const element = document.getElementById(sectionId);
         if (element) {
           setIsOpen(false);
-          const navbar = document.querySelector('nav');
-          const navbarHeight = navbar ? navbar.offsetHeight : 0;
-          const targetPosition = element.offsetTop - navbarHeight - 20;
 
-          // Smooth scroll with shorter duration
           element.scrollIntoView({
             behavior: 'smooth',
             block: 'start'
@@ -82,11 +78,7 @@ const Navbar = () => {
       const element = document.getElementById(sectionId);
       if (element) {
         setIsOpen(false);
-        const navbar = document.querySelector('nav');
-        const navbarHeight = navbar ? navbar.offsetHeight : 0;
-        const targetPosition = element.offsetTop - navbarHeight - 20;
 
-        // Smooth scroll with shorter duration
         element.scrollIntoView({
           behavior: 'smooth',
           block: 'start'

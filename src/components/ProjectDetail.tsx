@@ -15,6 +15,7 @@ import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 
 import { projects as projectData } from '../projects';
+import type { ProjectData } from '../projects/types';
 
 
 // Custom styles for Swiper components
@@ -67,7 +68,7 @@ const customStyles = `
 const ProjectDetail = () => {
   const { id } = useParams();
   const navigate = useNavigate();
-  const [project, setProject] = useState<any>(null);
+  const [project, setProject] = useState<ProjectData | null>(null);
 
   // Inject custom styles
   useEffect(() => {
